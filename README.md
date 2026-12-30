@@ -7,20 +7,25 @@ This is your copy of the exercise repository for the course
 - Each module has a folder, `module-N/`, and each exercise has its own folder inside it.
 - An exercise folder has a `README.md` with the task, a file to edit (`exercise.js`) and a test file (`exercise.test.js`).
 - Edit `exercise.js`. Do not change the tests to make them pass.
+- The `helpers/` folder is used by the tests. You do not need to open it.
 
 ## Run the tests
-You need a current LTS version of Node.js. No `npm install` is needed.
+You need a current LTS version of Node.js. Nothing else has to be installed.
 
 ```sh
-# all tests
-npm test
+# one exercise: go to its folder first
+cd module-0/three-lines
+node --test
 
-# one exercise
-node --test module-0/example
+# all exercises: run the same command in the main folder of the repository
+node --test
 ```
 
 Passing tests show your code behaves as expected. They do not replace understanding it.
-Do not use AI assistants for the exercises.
+Do not use AI assistants for the exercises: you learn by solving them yourself.
+
+## Solutions
+Each module on the course website has a separate page with solutions. Try the exercise first.
 
 ## Automated checks
 Every push runs the tests on GitHub (see the **Actions** tab). A red mark means some
