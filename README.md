@@ -7,7 +7,8 @@ This is your copy of the exercise repository for the course
 - Each module has a folder, `module-N/`, and each exercise has its own folder inside it.
 - An exercise folder has a `README.md` with the task, a file to edit (`exercise.js`) and a test file (`exercise.test.js`).
 - Edit `exercise.js`. Do not change the tests to make them pass.
-- The `helpers/` folder is used by the tests. You do not need to open it.
+- From Module 1 on, a module also has the folders `practice/` (for your own files), `project/` and `checkpoint/`.
+- The `helpers/` folder contains code that the tests use, and `ask.js`, which your programs use from Module 1 on. Do not change it.
 
 ## Run the tests
 You need a current LTS version of Node.js. Nothing else has to be installed.
