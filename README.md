@@ -4,6 +4,7 @@ This is your copy of the exercise repository for the course
 [Programming from scratch with JavaScript](https://gtntouch.github.io/programming-from-scratch-js/en/).
 
 ## How it works
+- Every task is also there in Russian, in the file `README.ru.md`.
 - Each module has a folder, `module-N/`, and each exercise has its own folder inside it.
 - An exercise folder has a `README.md` with the task, a file to edit (`exercise.js`) and a test file (`exercise.test.js`).
 - Edit `exercise.js`. Do not change the tests to make them pass.
